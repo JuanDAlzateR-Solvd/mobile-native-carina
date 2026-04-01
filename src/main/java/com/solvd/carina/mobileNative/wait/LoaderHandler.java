@@ -1,4 +1,4 @@
-package com.solvd.carina.mobileNative.wait;
+package com.solvd.carina.mobilenative.wait;
 
 import com.zebrunner.carina.webdriver.decorator.ExtendedWebElement;
 import org.openqa.selenium.By;

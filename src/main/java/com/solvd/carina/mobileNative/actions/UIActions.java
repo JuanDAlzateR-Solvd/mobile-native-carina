@@ -1,4 +1,4 @@
-package com.solvd.carina.mobileNative.actions;
+package com.solvd.carina.mobilenative.actions;
 
 import com.zebrunner.carina.webdriver.decorator.ExtendedWebElement;
 import org.openqa.selenium.JavascriptExecutor;

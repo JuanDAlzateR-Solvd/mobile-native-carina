@@ -1,4 +1,4 @@
-package com.solvd.carina.mobileNative.wait;
+package com.solvd.carina.mobilenative.wait;
 
 public final class Timeouts {
     public static final int SHORT = 5;

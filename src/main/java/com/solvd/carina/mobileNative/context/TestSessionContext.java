@@ -1,6 +1,6 @@
-package com.solvd.carina.mobileNative.context;
+package com.solvd.carina.mobilenative.context;
 
-import com.solvd.carina.mobileNative.data.model.TestUser;
+import com.solvd.carina.mobilenative.data.model.TestUser;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

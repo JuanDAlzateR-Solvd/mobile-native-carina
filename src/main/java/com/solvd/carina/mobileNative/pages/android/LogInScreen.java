@@ -1,10 +1,10 @@
-package com.solvd.carina.mobileNative.pages.android;
+package com.solvd.carina.mobilenative.pages.android;
 
-import com.solvd.carina.mobileNative.context.TestSessionContext;
-import com.solvd.carina.mobileNative.data.model.TestUser;
-import com.solvd.carina.mobileNative.data.model.TestUsers;
-import com.solvd.carina.mobileNative.data.model.UserType;
-import com.solvd.carina.mobileNative.pages.common.LogInScreenBase;
+import com.solvd.carina.mobilenative.context.TestSessionContext;
+import com.solvd.carina.mobilenative.data.model.TestUser;
+import com.solvd.carina.mobilenative.data.model.TestUsers;
+import com.solvd.carina.mobilenative.data.model.UserType;
+import com.solvd.carina.mobilenative.pages.common.LogInScreenBase;
 import com.zebrunner.carina.utils.factory.DeviceType;
 import com.zebrunner.carina.webdriver.decorator.ExtendedWebElement;
 import com.zebrunner.carina.webdriver.locator.ExtendedFindBy;

@@ -1,4 +1,4 @@
-package com.solvd.carina.mobileNative.utils;
+package com.solvd.carina.mobilenative.utils;
 
 import java.util.regex.Pattern;
 

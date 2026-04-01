@@ -1,4 +1,4 @@
-package com.solvd.carina.mobileNative.utils;
+package com.solvd.carina.mobilenative.utils;
 
 import com.zebrunner.carina.crypto.Algorithm;
 import com.zebrunner.carina.crypto.CryptoTool;

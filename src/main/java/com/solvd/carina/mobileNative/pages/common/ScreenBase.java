@@ -1,9 +1,9 @@
-package com.solvd.carina.mobileNative.pages.common;
+package com.solvd.carina.mobilenative.pages.common;
 
-import com.solvd.carina.mobileNative.actions.UIActions;
-import com.solvd.carina.mobileNative.wait.LoaderHandler;
-import com.solvd.carina.mobileNative.wait.Timeouts;
-import com.solvd.carina.mobileNative.wait.WaitUtil;
+import com.solvd.carina.mobilenative.actions.UIActions;
+import com.solvd.carina.mobilenative.wait.LoaderHandler;
+import com.solvd.carina.mobilenative.wait.Timeouts;
+import com.solvd.carina.mobilenative.wait.WaitUtil;
 import com.zebrunner.carina.webdriver.decorator.PageOpeningStrategy;
 import com.zebrunner.carina.webdriver.gui.AbstractPage;
 import org.openqa.selenium.By;

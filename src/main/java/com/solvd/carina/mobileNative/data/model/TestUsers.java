@@ -1,4 +1,4 @@
-package com.solvd.carina.mobileNative.data.model;
+package com.solvd.carina.mobilenative.data.model;
 
 public final class TestUsers {
 

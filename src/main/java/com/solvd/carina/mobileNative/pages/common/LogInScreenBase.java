@@ -1,6 +1,6 @@
-package com.solvd.carina.mobileNative.pages.common;
+package com.solvd.carina.mobilenative.pages.common;
 
-import com.solvd.carina.mobileNative.data.model.UserType;
+import com.solvd.carina.mobilenative.data.model.UserType;
 import org.openqa.selenium.WebDriver;
 
 public abstract class LogInScreenBase extends ScreenBase {
