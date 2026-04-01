@@ -51,4 +51,12 @@ public abstract class ScreenBase extends AbstractPage {
         getDriver().switchTo().alert().accept();
     }
 
+    public boolean isVisible() {
+
+        if (getUiLoadedMarker().isElementPresent(Timeouts.MEDIUM)) {
+            return getUiLoadedMarker().isVisible(Timeouts.SHORT);
+        }
+        return false;
+    }
+
 }

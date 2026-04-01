@@ -1,17 +1,17 @@
 package com.solvd.carina.mobilenative.pages.android;
 
-import com.solvd.carina.mobilenative.context.TestSessionContext;
-import com.solvd.carina.mobilenative.data.model.TestUser;
-import com.solvd.carina.mobilenative.data.model.TestUsers;
 import com.solvd.carina.mobilenative.data.model.UserType;
 import com.solvd.carina.mobilenative.pages.common.LogInScreenBase;
 import com.zebrunner.carina.utils.factory.DeviceType;
 import com.zebrunner.carina.webdriver.decorator.ExtendedWebElement;
 import com.zebrunner.carina.webdriver.locator.ExtendedFindBy;
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
 @DeviceType(pageType = DeviceType.Type.ANDROID_PHONE, parentClass = LogInScreenBase.class)
 public class LogInScreen extends LogInScreenBase {
+
+    //Change locators for AndroidFindBy??
 
     @ExtendedFindBy(accessibilityId = "test-Username")
     private ExtendedWebElement userNameInput;
@@ -31,6 +31,11 @@ public class LogInScreen extends LogInScreenBase {
     @ExtendedFindBy(androidUIAutomator = "new UiSelector().text(\"problem_user\")")
     private ExtendedWebElement problemUser;
 
+    @ExtendedFindBy(accessibilityId = "test-Error message")
+    private ExtendedWebElement errorMessageContainer;
+
+    @ExtendedFindBy(androidUIAutomator = "new UiSelector().text(\"Sorry, this user has been locked out.\")")
+    private ExtendedWebElement lockedOutUserMessage;
 
     public LogInScreen(WebDriver driver) {
         super(driver);
@@ -38,41 +43,39 @@ public class LogInScreen extends LogInScreenBase {
     }
 
     @Override
-    public void typeUsername(String username) {
-        userNameInput.type(username);
+    public ExtendedWebElement getUserNameInput() {
+        return userNameInput;
     }
 
     @Override
-    public void typePassword(String password) {
-        passwordInput.type(password);
+    public ExtendedWebElement getPasswordInput() {
+        return passwordInput;
     }
 
     @Override
-    public void clickLoginButton() {
-        loginButton.click();
+    public ExtendedWebElement getLoginButton() {
+        return loginButton;
     }
 
     @Override
-    public void chooseUser(UserType userType){
-       ExtendedWebElement userAutoFill = getUserAutoFill(userType);
-       userAutoFill.click();
-       TestSessionContext.setCurrentUser(TestUsers.byType(userType));
+    public String getErrorMessageText() {
+        ExtendedWebElement errorText = errorMessageContainer.findExtendedWebElement(
+                By.className("android.widget.TextView")
+        );
+        String errorMessageText = errorText.getAttribute("text");
+        logger.debug("getErrorMessageText() = {}", errorMessageText);
+        return errorMessageText;
     }
 
     @Override
-    public void fillUserInfo(UserType userType){
-        TestUser testUser=TestUsers.byType(userType);
-        typeUsername(testUser.getUsername());
-        typePassword(testUser.getPassword());
-        TestSessionContext.setCurrentUser(testUser);
-    }
-
-    private ExtendedWebElement getUserAutoFill(UserType userType){
+    protected ExtendedWebElement getUserAutoFill(UserType userType){
         return switch (userType) {
             case STANDARD -> standardUser;
             case LOCKED_OUT -> lockedOutUser;
             case PROBLEM -> problemUser;
         };
     }
+
+
 
 }

@@ -1,6 +1,6 @@
-package com.solvd.carina.mobileNative;
+package com.solvd.carina.mobilenative;
 
-import com.solvd.carina.mobileNative.context.TestSessionContext;
+import com.solvd.carina.mobilenative.context.TestSessionContext;
 import com.zebrunner.carina.core.IAbstractTest;
 import org.testng.annotations.AfterMethod;
 
